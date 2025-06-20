@@ -19,11 +19,12 @@ Here will come the installation tutorial of the device, what make a professional
 | OUT FILTER | LPF from Q-Output | 1 is enough, if the pitch or the rolls are jumping up and down needed try 2 or 3 | 1 |
 | ACC FILTER | LPF of Accelerator sensor | 3 is enough, if it is unstable try 6 | 1 |
 | GYR FILTER | LPF of Gyroscope sensor | 3 is enough, if it is unstable try 6 | 1 |
+| Compensation | Acc vs Gyro Compensation | 230 is fast, if it is unstable try 100 | 230 |
 | Sensor Hz | Velocity of Q | 20Hz, if you notice the Yaw Degree is not aligned try to increase the Hz | 20Hz|
 | Att+GPS | GPS Compensate Attitude | Shall be enabled, on long term turn it is mandatory to automatically align "precession", also limit the pitch up-down during takeoff | Enabled|
 | GYRO DPS | Max of Gyroscope | 64 Degree per second is of for Attitude | 64 DPS |
 | ACC G- | Max of Accelerometer | 4G is enough for attitude, during the G-Meter this will be automatically increased by settings | 4G |
-| GYRO ODR | Output data rate | Lower this value if you experience wrong behavior | 1000 |
+| GYRO ODR | Output data rate | Lower this value if you experience wrong behavior | 500 |
 | ACC ODR | Output data rate |Lower this value if you experience wrong behavior | 250 |
 
 ### barometer
