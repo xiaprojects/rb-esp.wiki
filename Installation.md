@@ -10,6 +10,8 @@ Here will come the installation tutorial of the device, what make a professional
 
 ## references
 - https://www.youtube.com/watch?v=8FwM3qiaDVQ
+- https://youtu.be/E1J9K4vuqnA
+- https://youtu.be/GbYNz0SvVLU
 
 ## aircraft setup
 ### noises
