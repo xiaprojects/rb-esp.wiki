@@ -7,11 +7,29 @@
 3. Do many attempts crossing wiring in different way
 4. Change the dc-dc converter
 
-## list
+
+## Displays
 | Item	| Price	| Shop | Url |
 | --- | --- | --- | --- |
 | ESP DISPLAY 2.8|€ 56,00|AMZ|https://www.amazon.it/dp/B0DMJZPH2R|
+| ESP DISPLAY 2.8 NON TOUCH|€ 48,00|AMZ|https://amzn.eu/d/0mDZdYB|
+
+## Items
+| Item	| Price	| Shop | Url |
+| --- | --- | --- | --- |
 | BMP280|€ 10,00|AMZ|https://www.amazon.it/dp/B0BN1NXG4D|
-| NEO M6N|€ 10,00|ALI|https://it.aliexpress.com/item/1005005769832841.html|
-| 12V-DC-DC-5V|	€ 8,00	|AMZ	|https://www.amazon.it/dp/B0DPM9FDV3|
-| USB Cables A|	€ 8,00	|AMZ	|https://www.amazon.it/-/en/Amazon-Charging-480Mbps-Certified-Samsung/dp/B01GGKYKQM/|
+| NEO M8N|€ 10,00|ALI|https://it.aliexpress.com/item/1005005769832841.html|
+| 12V-DC-DC-5V|	€ 9,00	|AMZ	|https://www.amazon.it/dp/B07VQ89RZG|
+| GPS Antenna |€ 10,00 |AMZ |https://amzn.eu/d/cS2M9HX|
+| USB Cables A |€ 8,00	|AMZ	|https://amzn.eu/d/e0xSJsg|
+| 90° USB Plug | € 8,00	 |AMZ | https://www.amazon.it/dp/B0BDZCMYZG|
+
+
+
+## Alternatives
+| Item	| Price	| Shop | Url |
+| --- | --- | --- | --- |
+| 12V-DC-DC-5V|	€ 9,00	|AMZ	|https://amzn.eu/d/0mjNzyS|
+| Dremel heads|	€ 18,00	|AMZ	|https://amzn.eu/d/h3Swv8g|
+
+
