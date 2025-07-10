@@ -23,6 +23,7 @@
 | GPS Antenna |€ 10,00 |AMZ |https://amzn.eu/d/cS2M9HX|
 | USB Cables A |€ 8,00	|AMZ	|https://amzn.eu/d/e0xSJsg|
 | 90° USB Plug | € 8,00	 |AMZ | https://www.amazon.it/dp/B0BDZCMYZG|
+| USB Female | € 9,00 | AMZ | https://amzn.eu/d/cRYEwzF |
 
 
 
