@@ -14,3 +14,4 @@ https://youtu.be/_UpJ-1j9T4o
 ![BackBack](https://github.com/user-attachments/assets/2bf8677e-513e-4f2a-8d83-311603050b20)
 ![BackInternal](https://github.com/user-attachments/assets/f65967a8-e25c-452d-ab96-5306a970cb70)
 ![Side](https://github.com/user-attachments/assets/c8867182-5bfb-4f05-94ff-1a69d982c306)
+![57mmOutsideRoundNoCut](https://github.com/user-attachments/assets/64159f59-c3b3-4300-b780-e8037998c417)
