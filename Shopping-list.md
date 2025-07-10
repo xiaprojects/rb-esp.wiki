@@ -13,6 +13,7 @@
 | --- | --- | --- | --- |
 | ESP DISPLAY 2.8|€ 56,00|AMZ|https://www.amazon.it/dp/B0DMJZPH2R|
 | ESP DISPLAY 2.8 NON TOUCH|€ 48,00|AMZ|https://amzn.eu/d/0mDZdYB|
+| ESP DISPLAY 2.1 | € 45,00 | AMZ | https://amzn.eu/d/4gKAjw5 |
 
 ## Items
 | Item	| Price	| Shop | Url |
@@ -32,5 +33,7 @@
 | --- | --- | --- | --- |
 | 12V-DC-DC-5V|	€ 9,00	|AMZ	|https://amzn.eu/d/0mjNzyS|
 | Dremel heads|	€ 18,00	|AMZ	|https://amzn.eu/d/h3Swv8g|
+| Ferriti | € 12,00 | AMZ | https://amzn.eu/d/4hb8nOG |
+| NEO M6N | € 15,00 | AMZ | https://amzn.eu/d/2Rc7Miu |
 
 
