@@ -9,25 +9,39 @@ Here will come the installation tutorial of the device, what make a professional
 # setup
 
 ## references
-- https://www.youtube.com/watch?v=8FwM3qiaDVQ
-- https://youtu.be/E1J9K4vuqnA
-- https://youtu.be/GbYNz0SvVLU
+
+| Topic | Link | Language |
+| --- | --- | --- |
+| Overall final product and setup |  https://www.youtube.com/watch?v=8FwM3qiaDVQ  | ENG |
+| Wiring |  https://youtu.be/E1J9K4vuqnA  | FRA |
+| Software install - Flashing |  https://youtu.be/GbYNz0SvVLU  | FRA |
+| HW Check: Attitude | https://youtu.be/x7RNojG_dKQ  | ENG |
+
 
 ## aircraft setup
+1. When you are on the ground with engine off you need to **CALIBRATE** the device in **Settings**
+2. When you fly and the device is not going well BEFORE changing the parameters **CAGE** it
+3. If you experiment problems: records a video of the landscape view and than go in the screen of the "Vibration Setup", share it to the community and a solution will come
+
 ### noises
 #### parameters
+
+**Recommendation to check these values in fly mode with a partner**
+
 | PAR | Description | Example value | Best value with low noises |
 | --- | --- | --- | --- |
-| OUT FILTER | LPF from Q-Output | 1 is enough, if the pitch or the rolls are jumping up and down needed try 2 or 3 | 1 |
-| ACC FILTER | LPF of Accelerator sensor | 3 is enough, if it is unstable try 6 | 1 |
-| GYR FILTER | LPF of Gyroscope sensor | 3 is enough, if it is unstable try 6 | 1 |
+| OUT FILTER | SW LPF from Q-Output | 1 is enough, if the pitch or the rolls are jumping up and down needed try 2 or 3 | 3 |
+| ACC FILTER | SW LPF of Accelerator sensor | 3 is enough, if it is unstable try 6 | 6 |
+| GYR FILTER | SW LPF of Gyroscope sensor | 3 is enough, if it is unstable try 6 | 9 |
 | Compensation | Acc vs Gyro Compensation | 230 is fast, if it is unstable try 100 | 230 |
 | Sensor Hz | Velocity of Q | 20Hz, if you notice the Yaw Degree is not aligned try to increase the Hz | 20Hz|
 | Att+GPS | GPS Compensate Attitude | Shall be enabled, on long term turn it is mandatory to automatically align "precession", also limit the pitch up-down during takeoff | Enabled|
 | GYRO DPS | Max of Gyroscope | 64 Degree per second is of for Attitude | 64 DPS |
 | ACC G- | Max of Accelerometer | 4G is enough for attitude, during the G-Meter this will be automatically increased by settings | 4G |
-| GYRO ODR | Output data rate | Lower this value if you experience wrong behavior | 500 |
-| ACC ODR | Output data rate |Lower this value if you experience wrong behavior | 250 |
+| GYRO ODR | Output data rate | Lower this value if you experience wrong behavior | 30 DR |
+| ACC ODR | Output data rate |Lower this value if you experience wrong behavior | 30 DR |
+| GYRO LPF | HW Low pass filter | Lower this value if you experience wrong behavior | 0 LPF |
+| ACC LPF | HW Low pass filter |Lower this value if you experience wrong behavior | 0 LPF |
 
 ### barometer
 1. Go in a known altitude "HAS" and calculate at 1013 hPa the altitude (do not use GPS or similar because at 1013 is different)
