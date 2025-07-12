@@ -23,6 +23,7 @@ The boxes can be customised with logo and different sizes, we suggest that once 
 * Here you can find all the STL file to 3d print yourself the box:
 ![RB02](https://github.com/user-attachments/assets/9a6982bf-0099-4817-9ae9-b7f6cceae29a)
 * [RB-02-BOX-STL-1.1.11.zip](https://github.com/user-attachments/files/20744265/RB-02-BOX-STL-1.1.11.zip)
+* https://www.thingiverse.com/thing:7088576
 
 
 
@@ -44,6 +45,7 @@ The boxes can be customised with logo and different sizes, we suggest that once 
 * Here you can find all the STL file to 3d print yourself the box:
 ![RB02](https://github.com/user-attachments/assets/9a6982bf-0099-4817-9ae9-b7f6cceae29a)
 * [RB-02-BOX-STL-1.1.11.zip](https://github.com/user-attachments/files/20744265/RB-02-BOX-STL-1.1.11.zip)
+* https://www.thingiverse.com/thing:7088576
 
 
 ## 2.8" Touch FRONT Installation
@@ -59,7 +61,7 @@ The boxes can be customised with logo and different sizes, we suggest that once 
 
 ### Files Download
 ![80mmOutsideRoundNoCut](https://github.com/user-attachments/assets/e752843d-6cf0-4025-a7cc-a8aa8d3b55c9)
-
+* https://www.thingiverse.com/thing:7087868
 
 
 
