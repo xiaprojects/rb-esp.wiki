@@ -6,6 +6,12 @@ Here will come the installation tutorial of the device, what make a professional
 2. Aircraft profile shall be entered in the setup before any usage
 3. Download the INSTALL MANUAL and FILL it
 
+# Manuals
+| Topic | Application | Download |
+| --- | --- | --- |
+| Operator Manual | Operator | [RB-02 Operator Manual V.25A.pdf](https://github.com/user-attachments/files/21209924/RB-02.Operator.Manual.V.25A.pdf) |
+
+
 # setup
 
 ## references
