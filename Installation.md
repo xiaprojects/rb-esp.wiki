@@ -58,4 +58,16 @@ Here will come the installation tutorial of the device, what make a professional
 1. Select the baud rate
 
 ### speed arcs
-- Values are in degree
+- Tutorial: https://www.youtube.com/watch?v=gP9TrgqlwbQ
+
+| Parameter | Description | Example |
+| --- | --- | --- |
+| Unit |  | Kmh or KT |
+| Degree Start |  | 0° |
+| Degree End |  | 270° |
+| Speed Start |  | 0 kmh |
+| Speed End |  | 270 kmh |
+| White Degree Start |  | 45° |
+| Green Degree Start |  | 90° |
+| Yellow Degree Start |  | 180° |
+| Red Degree Start |  | 285 |
