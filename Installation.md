@@ -56,6 +56,9 @@ Here will come the installation tutorial of the device, what make a professional
 
 ### gps
 1. Select the baud rate
+2. It shall say "DATA RECEIVED"
+3. If it is not connected please investigate the wiring diagram
+4. Contact Community for support
 
 ### speed arcs
 - Tutorial: https://www.youtube.com/watch?v=gP9TrgqlwbQ
