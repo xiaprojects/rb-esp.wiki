@@ -60,6 +60,23 @@ The boxes can be customised with logo and different sizes, we suggest that once 
 3. Use some Glue or Silicon to fix the display
 
 ### Files Download
+<img width="530" height="501" alt="RB-02-Box-FrontInstall-1 1 27" src="https://github.com/user-attachments/assets/5a4f4f85-5a21-4f50-927b-3f6f2000e406" />
+- [RB-02-BOX-STL-FRONT-1.1.27.zip](https://github.com/user-attachments/files/21474680/RB-02-BOX-STL-FRONT-1.1.27.zip)
+- https://www.thingiverse.com/thing:7103368
+
+
+## 2.8" Touch FRONT Installation
+* Device is mounted from the FRONT, not BEHIND
+* This do not need to be cutted
+* You shall install a dedicated software
+* Dimensions:
+
+### Instruction
+1. 3D print the box
+2. Connect wirings using online guides
+3. Use some Glue or Silicon to fix the display
+
+### Files Download
 ![80mmOutsideRoundNoCut](https://github.com/user-attachments/assets/e752843d-6cf0-4025-a7cc-a8aa8d3b55c9)
 * https://www.thingiverse.com/thing:7087868
 
@@ -79,3 +96,4 @@ The boxes can be customised with logo and different sizes, we suggest that once 
 ### Files Download
 ![57mmOutsideRoundNoCut](https://github.com/user-attachments/assets/64159f59-c3b3-4300-b780-e8037998c417)
 
+https://www.thingiverse.com/thing:7099348
