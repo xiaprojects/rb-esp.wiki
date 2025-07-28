@@ -60,9 +60,11 @@ The boxes can be customised with logo and different sizes, we suggest that once 
 3. Use some Glue or Silicon to fix the display
 
 ### Files Download
-<img width="530" height="501" alt="RB-02-Box-FrontInstall-1 1 27" src="https://github.com/user-attachments/assets/5a4f4f85-5a21-4f50-927b-3f6f2000e406" />
-- [RB-02-BOX-STL-FRONT-1.1.27.zip](https://github.com/user-attachments/files/21474680/RB-02-BOX-STL-FRONT-1.1.27.zip)
-- https://www.thingiverse.com/thing:7103368
+
+![RB-02-Box-FrontInstall-1127](https://github.com/user-attachments/assets/5a4f4f85-5a21-4f50-927b-3f6f2000e406)
+
+* [RB-02-BOX-STL-FRONT-1.1.27.zip](https://github.com/user-attachments/files/21474680/RB-02-BOX-STL-FRONT-1.1.27.zip)
+* https://www.thingiverse.com/thing:7103368
 
 
 ## 2.8" Touch FRONT Installation
