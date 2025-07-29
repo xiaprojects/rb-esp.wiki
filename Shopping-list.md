@@ -1,11 +1,19 @@
 ## notes
 1. Do not do things if you are not skilled
 2. Here is a sample list, you can customise and propose and upgrade
+
+### gps 5V?
+We discovered a few GPS are 3.3V and other are 5V, please verity and connect it to the right power source as defined in the wiring diagram.
+
 ### radio noises
 1. First of all verify that your radio is installed very well: may be if you are here is the first "digital" instrument that you install in your experimental, this may shiny defects of wiring or bad grouding
 2. Do not use 4 wires USB charging cables: cut the data+ and data-
 3. Do many attempts crossing wiring in different way
 4. Change the dc-dc converter
+5. We discovered that there are some GPS-Antenna with bad shield that may impact your 130.000 Mhz or 121.000 Mhz
+6. Verify by crossing "twisting" wirings cables if it solve the problem
+7. Verify with builder if you need to put a resistor (or capacitor) in I2C or UART
+
 
 
 ## Displays
@@ -25,6 +33,8 @@
 | USB Cables A |€ 8,00	|AMZ	|https://amzn.eu/d/e0xSJsg|
 | 90° USB Plug | € 8,00	 |AMZ | https://www.amazon.it/dp/B0BDZCMYZG|
 | USB Female | € 9,00 | AMZ | https://amzn.eu/d/cRYEwzF |
+| Screws | |  |  |
+| Silicon Glue | |  |  |
 
 
 
@@ -36,4 +46,9 @@
 | Ferriti | € 12,00 | AMZ | https://amzn.eu/d/4hb8nOG |
 | NEO M6N | € 15,00 | AMZ | https://amzn.eu/d/2Rc7Miu |
 
+
+### Why Alternatives?
+We give you alternatives to you can solve-find-workaround solution in case your aircraft has some "issues". Here are some examples pictures.
+
+![RB-02-Example-DC-DC-Stabilised](https://github.com/user-attachments/assets/9ee977f3-8bb7-4891-b100-3068efe47e17)
 
