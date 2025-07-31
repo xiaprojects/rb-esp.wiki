@@ -13,8 +13,7 @@ We discovered a few GPS are 3.3V and other are 5V, please verity and connect it 
 5. We discovered that there are some GPS-Antenna with bad shield that may impact your 130.000 Mhz or 121.000 Mhz
 6. Verify by crossing "twisting" wirings cables if it solve the problem
 7. Verify with builder if you need to put a resistor (or capacitor) in I2C or UART
-
-
+8. Avoid this: https://www.amazon.it/dp/B07R7RC96G we discovered that this make a lot of radio noises
 
 ## Displays
 | Item	| Price	| Shop | Url |
@@ -27,14 +26,16 @@ We discovered a few GPS are 3.3V and other are 5V, please verity and connect it 
 | Item	| Price	| Shop | Url |
 | --- | --- | --- | --- |
 | BMP280|€ 10,00|AMZ|https://www.amazon.it/dp/B0BN1NXG4D|
-| NEO M8N|€ 10,00|ALI|https://it.aliexpress.com/item/1005005769832841.html|
+| NEO M6N|€ 12,00|AMZ|https://www.amazon.it/dp/B09J916W5V|
 | 12V-DC-DC-5V|	€ 9,00	|AMZ	|https://www.amazon.it/dp/B07VQ89RZG|
-| GPS Antenna |€ 10,00 |AMZ |https://amzn.eu/d/cS2M9HX|
+| GPS Antenna |€ 15,00 |AMZ |https://amzn.eu/d/cS2M9HX|
 | USB Cables A |€ 8,00	|AMZ	|https://amzn.eu/d/e0xSJsg|
 | 90° USB Plug | € 8,00	 |AMZ | https://www.amazon.it/dp/B0BDZCMYZG|
 | USB Female | € 9,00 | AMZ | https://amzn.eu/d/cRYEwzF |
-| Screws | |  |  |
+| Screws | |  | 2xM3x25mm |
 | Silicon Glue | |  |  |
+| Micro SD Card 32GB | |  |  |
+
 
 
 
@@ -44,7 +45,10 @@ We discovered a few GPS are 3.3V and other are 5V, please verity and connect it 
 | 12V-DC-DC-5V|	€ 9,00	|AMZ	|https://amzn.eu/d/0mjNzyS|
 | Dremel heads|	€ 18,00	|AMZ	|https://amzn.eu/d/h3Swv8g|
 | Ferriti | € 12,00 | AMZ | https://amzn.eu/d/4hb8nOG |
+| NEO M8N|€ 10,00|ALI|https://it.aliexpress.com/item/1005005769832841.html|
 | NEO M6N | € 15,00 | AMZ | https://amzn.eu/d/2Rc7Miu |
+| GPS Antenna| € 5,00 | ALI | https://a.aliexpress.com/_EItbjHc |
+
 
 
 ### Why Alternatives?
