@@ -20,3 +20,6 @@ https://youtu.be/_UpJ-1j9T4o
 ![RB-02-Case90mm](https://github.com/user-attachments/assets/8013a441-d3ab-4056-bb7d-33dbe1f1846a)
 ![RB-02-2 1-Front-Install](https://github.com/user-attachments/assets/432d4651-b834-4ebb-ad60-4f5b9106c205)
 ![RB-02-FrontInstall-80mm](https://github.com/user-attachments/assets/3c8a3c57-1400-465c-927d-03caa7335a11)
+![RB-05-RemoteTrafficViewerStratux-SideView](https://github.com/user-attachments/assets/b33d11df-5305-4dc7-8c7e-d2a54dc254d4)
+![RB-05-RemoteTrafficViewerStratux-FrontView](https://github.com/user-attachments/assets/9df5f9a9-fcc2-4cb3-b241-abfb1a031075)
+
