@@ -87,5 +87,13 @@ The RB-02 has an INTERNAL ADC converted which estimates the INTERNAL voltage, if
 The SD-Card shall be formatted in FAT32 and maximun size is 32GB
 ## GPS
 ## Bluetooth
+The RB-05 is using the Bluetooth Connection to existing FLARM-Stratux devices enabled. Before going to attempt to install the RB-05 software, you shall check if your Stratux is already sending the Traffic data to the Bluetooth BLE Channel 0xFFE0 0xFFE1.
+The validation of this feature can be achieved using your smartphone with any BLE listener app that supports "Notify" on Characteristic. Here you can see a real example of data received:
+![DiagIfYourStratuxHasBluetoothBLEEnabled](https://github.com/user-attachments/assets/b05e5699-7b6a-438b-8ae5-2196fb87cdfa)
+
+
+
+
+
 ## Knob
 
