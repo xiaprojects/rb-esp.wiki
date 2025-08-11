@@ -14,6 +14,7 @@ We discovered a few GPS are 3.3V and other are 5V, please verity and connect it 
 6. Verify by crossing "twisting" wirings cables if it solve the problem
 7. Verify with builder if you need to put a resistor (or capacitor) in I2C or UART
 8. Avoid this: https://www.amazon.it/dp/B07R7RC96G we discovered that this make a lot of radio noises
+9. Appication of alluminium protection on disply stripe to reduce nois
 
 ## Displays
 | Item	| Price	| Shop | Url |
