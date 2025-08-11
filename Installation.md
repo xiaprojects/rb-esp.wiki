@@ -30,6 +30,8 @@ Here will come the installation tutorial of the device, what make a professional
 3. If you experiment problems: records a video of the landscape view and than go in the screen of the "Vibration Setup", share it to the community and a solution will come
 
 ### noises
+There a dedicated chapter in the https://github.com/xiaprojects/rb-esp/wiki/Shopping-list
+
 #### parameters
 
 **Recommendation to check these values in fly mode with a partner**
@@ -74,3 +76,16 @@ Here will come the installation tutorial of the device, what make a professional
 | Green Degree Start |  | 90° |
 | Yellow Degree Start |  | 180° |
 | Red Degree Start |  | 285 |
+
+
+# Reliability
+## Barometer
+## Attitude indicator
+## Power Supply
+The RB-02 has an INTERNAL ADC converted which estimates the INTERNAL voltage, if you input +5V from the USB you shall read 4.2. If you power it directly from 12V you shall see 4.4 Volt ... 4.0 Volt. If you go on battery pack you shall read 4.1 Volt ... 3.5 Volt and display may flicker.
+## SD-Card
+The SD-Card shall be formatted in FAT32 and maximun size is 32GB
+## GPS
+## Bluetooth
+## Knob
+
