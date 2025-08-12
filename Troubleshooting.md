@@ -1,3 +1,15 @@
+## How to ask Support
+1. Read all the Wiki documents
+2. Verity in open and closed isses if the problem is already mentioned
+3. Check in table below if there some workaround
+4. Ask to the community --> Donate a coffee
+
+
+### Community support
+Community support is free and is in [Discord Channel](https://discord.gg/G4u6kjmrUG)
+
+
+### Common problems
 | Id | Topic | Fix | Link |
 |---|---|---|---|
 | [52](https://github.com/xiaprojects/rb-esp/issues/52) | Black screen on boot | Reinstall the software with Clear checkbox | https://youtu.be/GbYNz0SvVLU |
