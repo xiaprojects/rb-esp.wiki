@@ -86,14 +86,42 @@ The RB-02 has an INTERNAL ADC converted which estimates the INTERNAL voltage, if
 ## SD-Card
 The SD-Card shall be formatted in FAT32 and maximun size is 32GB
 ## GPS
-## Bluetooth
+## Bluetooth RB-05
 The RB-05 is using the Bluetooth Connection to existing FLARM-Stratux devices enabled. Before going to attempt to install the RB-05 software, you shall check if your Stratux is already sending the Traffic data to the Bluetooth BLE Channel 0xFFE0 0xFFE1.
+
+### Enable Bluetooth on Stratux
+1. Ensure you have up and running the RB-01 or RB-03 or Stratux 1.6 EU (may work on 2.0 PRE USA)
+2. Enable BT in your config.txt (you can find it in /boot/firmware/config.txt) and comment the line #dtoverlay=disable-bt (example of DISABLED bluetooth [config.txt](https://github.com/stratux/stratux/blob/master/image_build/stage2/10-stratux/files/config.txt))
+3. Enable the BLE 0xFFE0 in stratux.conf file (you can find it in /boot/firmware/stratux.conf)
+```
+  "BleOutputs": [
+    {
+      "Capability": 8,
+      "UUIDService": "FFE0",
+      "UUIDGatt": "FFE1",
+      "Characteristic": {}
+    },
+```
+
+### Validate Stratux
 The validation of this feature can be achieved using your smartphone with any BLE listener app that supports "Notify" on Characteristic. Here you can see a real example of data received:
 ![DiagIfYourStratuxHasBluetoothBLEEnabled](https://github.com/user-attachments/assets/b05e5699-7b6a-438b-8ae5-2196fb87cdfa)
 
+### Validate RB-05
+1. Once you checked the Stratux has Notify on 0xFFE0
+2. Install the RB-05 binary into the device
+3. Navigate to the latest page going on RIGHT
+4. There is a log of the device which is trying to connect to the **Stratux** bluetooth device and search of **0xFFE0**
+5. If you find **Notify Enabled** the RB-05 is correctly connected and waiting for traffic
 
+To ask support to the community you shall take a photo of the console log displayed in the [3]
 
-
+### Pre-Requirements RB-05
+1. Name of the device shall be **Stratux**
+2. Service shall be 0xFFE0 and Characteristic shall be 0xFFE1
+3. Notify shall be available
+4. Stratux shall advertise its name in 30 seconds after RB-05 power on
+5. We noticed that after 50 reconnection the Linux stack (Raspberry Stratux) will not accept anymore any connection, in this case you shall power cycle the Stratux, but is after 50 glitches...
 
 ## Knob
 
