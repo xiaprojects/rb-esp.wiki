@@ -24,18 +24,19 @@ We discovered a few GPS are 3.3V and other are 5V, please verity and connect it 
 | ESP DISPLAY 2.1 | € 45,00 | AMZ | https://amzn.eu/d/4gKAjw5 |
 
 ## Items
-| Item	| Price	| Shop | Url |
-| --- | --- | --- | --- |
-| BMP280|€ 10,00|AMZ|https://www.amazon.it/dp/B0BN1NXG4D|
-| NEO M6N|€ 12,00|AMZ|https://www.amazon.it/dp/B09J916W5V|
-| 12V-DC-DC-5V|	€ 9,00	|AMZ	|https://www.amazon.it/dp/B07VQ89RZG|
-| GPS Antenna |€ 15,00 |AMZ |https://amzn.eu/d/cS2M9HX|
-| USB Cables A |€ 8,00	|AMZ	|https://amzn.eu/d/e0xSJsg|
-| 90° USB Plug | € 8,00	 |AMZ | https://www.amazon.it/dp/B0BDZCMYZG|
-| USB Female | € 9,00 | AMZ | https://amzn.eu/d/cRYEwzF |
-| Screws | |  | 2xM3x25mm |
-| Silicon Glue | |  |  |
-| Micro SD Card 32GB | |  |  |
+| RB | Item	| Price	| Shop | Url |
+| --- | --- | --- | --- | --- |
+| RB-02 | BMP280|€ 10,00|AMZ|https://www.amazon.it/dp/B0BN1NXG4D|
+| RB-02| NEO M6N|€ 12,00|AMZ|https://www.amazon.it/dp/B09J916W5V|
+| RB-02 RB-05| 12V-DC-DC-5V|	€ 9,00	|AMZ	|https://www.amazon.it/dp/B07VQ89RZG|
+| RB-02| GPS Antenna |€ 15,00 |AMZ |https://amzn.eu/d/cS2M9HX|
+| RB-02 RB-05 | USB Cables A |€ 8,00	|AMZ	|https://amzn.eu/d/e0xSJsg|
+| RB-02 RB-05 | 90° USB Plug | € 8,00	 |AMZ | https://www.amazon.it/dp/B0BDZCMYZG|
+| RB-02 RB-05 | USB Female | € 9,00 | AMZ | https://amzn.eu/d/cRYEwzF |
+| RB-02 RB-05 | Screws | |  | 2xM3x25mm |
+| RB-02 RB-05 | Silicon Glue | |  |  |
+| RB-02 | Micro SD Card 32GB | |  |  |
+| RB-02 RB-05 | Aluminium Tape | |  |  |
 
 
 
