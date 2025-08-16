@@ -19,3 +19,4 @@ Community support is free and is in [Discord Channel](https://discord.gg/G4u6kjm
 | [52](https://github.com/xiaprojects/rb-esp/issues/52) | Black screen on boot | SD Card not supported, wrong size | [Installation](https://github.com/xiaprojects/rb-esp/wiki/Installation)|
 | [52](https://github.com/xiaprojects/rb-esp/issues/52) | Black screen on boot | SD Card not recognized, dirty pin: clean the pin ||
 |[18](https://github.com/xiaprojects/rb-esp/issues/18) | GPS not recognized ad any speed| GPS is 5V|[Wiring-Diagram](https://github.com/xiaprojects/rb-esp/wiki/Wiring-Diagram)|
+|[67](https://github.com/xiaprojects/rb-esp/issues/67) | Gyroscope instable | Install the specific calibration software|Calibrate and verify|
