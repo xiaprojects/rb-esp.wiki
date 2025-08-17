@@ -31,5 +31,8 @@ The RB startup is updated to facilitate the discovery of any problem on the disp
 5. Backlight 10%
 6. SD Card initialisation
 7. Backlight 100%
+
+
 So if you can ear the Buzzer and see the backlight going on you have a POWER problem on the +5V, to validate the power problem disconnect EVERYTHING (GPS, BMP, 12V adapter, anything) and power the display on USB port, it shall work.
 
+Another check that you can do is to press the reset button and check if the device works: if yes it has too low power on cold boot.
