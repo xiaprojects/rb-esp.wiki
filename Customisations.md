@@ -37,6 +37,14 @@ Here you can find useful information to request or implement a customisation
 # Tutorial
 ## Guidelines
 ### Code architecture
+| Cluster | Topic | Description |
+| --- | --- | --- |
+| SDK | LVGL | Today the 1.2.0 is based on 8.4, we will migrate to latest LVGL framework |
+| SDK | OS | Today the 1.2.0 is based on FreeRTos, we will migrate to a Certified for Aviation RT OS |
+| LINE | RB | Using BuildMachine.h you can change the product line and feature to be compiled |
+| UI | Page | Each page is inside a dedicated file |
+| UI | Events | Events are well clear reading an existing header .h file of a page, you must implement all of them |
+
 ### How to customise
 ## Flashing
 ### Tool
@@ -55,4 +63,24 @@ Here you can find useful information to request or implement a customisation
 | Start compilation | Click on the "flame" icon |
 ### Configure VSCode
 ### Compile RB
+First of all we strongly suggest to use official binaries, instead of trying to compile and install your build: official builds are enriched by code checks and automatic testing suites for reliability and are build by automatic system.
+
+Second: compilation of embedded ESP with FreeRTos and LVGL requies skills on C and low level implementation that may change during SDK evolutions.
+#### Tips
+| Problem | Solution |
+| --- | --- |
+| I have errors on the SDK | delete **sdkconfig** file and make a clean |
+| I have errors on the LVGL | manually patch LVGL and verify if the **sdkconfig** is correctly loaded |
+| I have RB compilation error | try to ask to the community, you shall have the knoledge base to fix them |
+
+
 ### Customise a feature
+1. Identify the file to be modified
+2. Modify it
+3. Create a test case
+4. Create a failure test case
+5. Evaluate environment condition that may fail your customisation
+6. Enable the INOP screen on these conditions
+7. Record a Video of the entire journey
+8. Open the ISSUE
+9. Make the merge request with comment # of the issue
