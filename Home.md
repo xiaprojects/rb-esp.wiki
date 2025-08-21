@@ -1,11 +1,12 @@
 # Welcome
 Welcome to RB Avionics Wiki, RB Avionics is a COMPLETE suite for your experimental aircraft, here is the current list of available products:
+![RB-Product-line-examples-300](https://github.com/user-attachments/assets/51ee530b-66cd-46df-a970-a6ef09aae3b6)
 | Product | Brief description | 
-| --- | --- |
+| ------- | ------- | 
 | RB-01 | 3D Synth view view with autopilot and radio remote controller |
 | RB-02 | SixPack digital replacement |
-| RB-03 | Traffic receiver |
-| RB-04 | Engine monitoring system |
+| RB-03 | Aircraft computer with multiple displays |
+| RB-04 | Engine monitoring system | 
 | RB-05 | Traffic display for stratux |
 
 ## How much does it costs?
@@ -16,6 +17,8 @@ Welcome to RB Avionics Wiki, RB Avionics is a COMPLETE suite for your experiment
 | RB-03 | FREE | 600€ with 10% Royalties | Donation | 1€/month |
 | RB-04 | FREE | 1500€ with 10% Royalties | Donation | 5€/month |
 | RB-05 | FREE | 100€ with 10% Royalties |  Donation | 1€/month |
+
+Here is the link for sponsorship and donations: https://www.paypal.com/ncp/payment/98TJZR3UQP34C
 
 ### Investments
 Incomings will be used to develop the roadmap, moving the instruments to be like "certifiable".
