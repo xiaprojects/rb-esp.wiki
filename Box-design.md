@@ -7,6 +7,9 @@ The boxes can be customised with logo and different sizes, we suggest that once 
 3. Before starting verify that you already own all needed tools, such as materials, dremel, silicon...
 4. Dig around the community content in case you have some new idea or problems
 
+# Community
+You can search for community design directly online in [ThingVerse](https://www.thingiverse.com/). Please join our discord channel for further details.
+
 # Display Sizes
 ## 2.8" NON Touch
 * This do not need to be cutted
@@ -66,6 +69,10 @@ The boxes can be customised with logo and different sizes, we suggest that once 
 * [RB-02-BOX-STL-FRONT-1.1.27.zip](https://github.com/user-attachments/files/21474680/RB-02-BOX-STL-FRONT-1.1.27.zip)
 * https://www.thingiverse.com/thing:7103368
 
+### Files Download alternative 2
+![RB-02-Case3-Malphodo](https://github.com/user-attachments/assets/7a84a0e9-b59a-4338-ae99-c1f6ee5269ea)
+* https://www.thingiverse.com/thing:7127640
+
 
 ## 2.8" Touch FRONT Installation
 * Device is mounted from the FRONT, not BEHIND
@@ -97,5 +104,8 @@ The boxes can be customised with logo and different sizes, we suggest that once 
 
 ### Files Download
 ![57mmOutsideRoundNoCut](https://github.com/user-attachments/assets/64159f59-c3b3-4300-b780-e8037998c417)
+* https://www.thingiverse.com/thing:7099348
 
-https://www.thingiverse.com/thing:7099348
+### Files Download alternative 2
+![RB-02-Case3-Malphodo](https://github.com/user-attachments/assets/7a84a0e9-b59a-4338-ae99-c1f6ee5269ea)
+* https://www.thingiverse.com/thing:7127640
