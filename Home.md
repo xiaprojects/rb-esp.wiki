@@ -8,6 +8,7 @@ Welcome to RB Avionics Wiki, RB Avionics is a COMPLETE suite for your experiment
 | RB-03 | Aircraft computer with multiple displays |
 | RB-04 | Engine monitoring system | 
 | RB-05 | Traffic display for stratux |
+| RB-06 | Android powered displays 6.25" 7" 8" 10.1" 12" |
 
 ## How much does it costs?
 | Product | Personal use, build by yourself | **Suggested** selling price for builders | Community support | Professional support |
