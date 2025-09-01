@@ -36,10 +36,22 @@ How to recreate the sdcard maps using existing DB Tiles MapBox style (sqlite)
 ## Tools MBTiles
 1. https://github.com/mapbox/mbutil.git To extract the file
 2. https://ffmpeg.org/download.html To convert the images to BMP RGB565
-3. https://www.openflightmaps.org/ or https://www.geoportail.gouv.fr/donnees/carte-oaci-vfr Map files
+3. Map files
 4. https://exiftool.org/install.html To verify the generated files
 5. https://www.sqlite.org/download.html To inspect the mapbox file
 6. Batch script to convert PNG to BMP RGB565
+
+### MapBox Sources
+Warning: not all maps are free, before dowload or use of the maps, **please verify the license model and pay the subscription to the vendor**.
+
+RB-02 is a Mapbox raster viewer: maps licenses is in charge to the user.
+
+
+Example of available sources:
+- https://www.openflightmaps.org/
+- https://www.geoportail.gouv.fr/donnees/carte-oaci-vfr 
+- https://xcsoar.org/download/maps/
+- https://github.com/stratux/stratux/blob/master/mapdata/download_mapdata.sh
 
 ### convert_png_to_rgb565.bat
 ```
