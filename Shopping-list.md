@@ -17,26 +17,26 @@ We discovered a few GPS are 3.3V and other are 5V, please verity and connect it 
 9. Appication of alluminium protection on disply stripe to reduce nois
 
 ## Displays
-| Item	| Price	| Shop | Url |
-| --- | --- | --- | --- |
-| ESP DISPLAY 2.8|€ 56,00|AMZ|https://www.amazon.it/dp/B0DMJZPH2R|
-| ESP DISPLAY 2.8 NON TOUCH|€ 48,00|AMZ|https://amzn.eu/d/0mDZdYB|
-| ESP DISPLAY 2.1 | € 45,00 | AMZ | https://amzn.eu/d/4gKAjw5 |
+| Item	| Price	| Shop | Url | Subpar/Bad |
+| --- | --- | --- | --- | --- |
+| ESP DISPLAY 2.8|€ 56,00|AMZ|https://www.amazon.it/dp/B0DMJZPH2R| 4% |
+| ESP DISPLAY 2.8 NON TOUCH|€ 48,00|AMZ|https://amzn.eu/d/0mDZdYB| 3% |
+| ESP DISPLAY 2.1 | € 45,00 | AMZ | https://amzn.eu/d/4gKAjw5 | 2% |
 
 ## Items
-| RB | Item	| Price	| Shop | Url |
-| --- | --- | --- | --- | --- |
-| RB-02 | BMP280|€ 10,00|AMZ|https://www.amazon.it/dp/B0BN1NXG4D|
-| RB-02| NEO M6N|€ 12,00|AMZ|https://www.amazon.it/dp/B09J916W5V|
-| RB-02 RB-05| 12V-DC-DC-5V|	€ 9,00	|AMZ	|https://www.amazon.it/dp/B07VQ89RZG|
-| RB-02| GPS Antenna |€ 15,00 |AMZ |https://amzn.eu/d/cS2M9HX|
-| RB-02 RB-05 | USB Cables A |€ 8,00	|AMZ	|https://amzn.eu/d/e0xSJsg|
-| RB-02 RB-05 | 90° USB Plug | € 8,00	 |AMZ | https://www.amazon.it/dp/B0BDZCMYZG|
-| RB-02 RB-05 | USB Female | € 9,00 | AMZ | https://amzn.eu/d/cRYEwzF |
-| RB-02 RB-05 | Screws | |  | 2xM3x25mm |
-| RB-02 RB-05 | Silicon Glue | |  |  |
-| RB-02 | Micro SD Card 32GB | |  |  |
-| RB-02 RB-05 | Aluminium Tape | |  |  |
+| RB | Item	| Price	| Shop | Url |  Subpar/Bad |
+| --- | --- | --- | --- | --- | --- |
+| RB-02 | BMP280|€ 10,00|AMZ|https://www.amazon.it/dp/B0BN1NXG4D| 2% |
+| RB-02| NEO M6N|€ 12,00|AMZ|https://www.amazon.it/dp/B09J916W5V| 8% |
+| RB-02 RB-05| 12V-DC-DC-5V|	€ 9,00	|AMZ	|https://www.amazon.it/dp/B07VQ89RZG| 7% |
+| RB-02| GPS Antenna |€ 15,00 |AMZ |https://amzn.eu/d/cS2M9HX| 1% |
+| RB-02 RB-05 | USB Cables A |€ 8,00	|AMZ	|https://amzn.eu/d/e0xSJsg| 0% |
+| RB-02 RB-05 | 90° USB Plug | € 8,00	 |AMZ | https://www.amazon.it/dp/B0BDZCMYZG| 2% |
+| RB-02 RB-05 | USB Female | € 9,00 | AMZ | https://amzn.eu/d/cRYEwzF | N/A |
+| RB-02 RB-05 | Screws | |  | 2xM3x25mm | N/A |
+| RB-02 RB-05 | Silicon Glue | |  |  | N/A |
+| RB-02 | Micro SD Card 32GB | |  |  | 50% |
+| RB-02 RB-05 | Aluminium Tape | |  |  |  N/A |
 
 
 
