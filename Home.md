@@ -18,8 +18,11 @@ Welcome to RB Avionics Wiki, RB Avionics is a COMPLETE suite for your experiment
 | RB-03 | FREE | 600€ with 10% Royalties | Donation | 1€/month |
 | RB-04 | FREE | 1500€ with 10% Royalties | Donation | 5€/month |
 | RB-05 | FREE | 100€ with 10% Royalties |  Donation | 1€/month |
+| RB-06 | FREE | 3500€ with 10% Royalties |  Donation | 1€/month |
 
 Here is the link for sponsorship and donations: https://www.paypal.com/ncp/payment/98TJZR3UQP34C
+
+Important note: if you are installing Map or other contents on the device please verify with the vendor the license fee.
 
 ### Investments
 Incomings will be used to develop the roadmap, moving the instruments to be like "certifiable".
