@@ -1,6 +1,6 @@
 # Welcome
 Welcome to RB Avionics Wiki, RB Avionics is a COMPLETE suite for your experimental aircraft, here is the current list of available products:
-![RB-Product-line-examples-300](https://github.com/user-attachments/assets/51ee530b-66cd-46df-a970-a6ef09aae3b6)
+![RB-Avionics-Line-example-Sep2025](https://github.com/user-attachments/assets/ea919a3a-3ac9-4ee9-b0f6-d373846b4699)
 | Product | Brief description | 
 | ------- | ------- | 
 | RB-01 | 3D Synth view view with autopilot and radio remote controller |
@@ -39,7 +39,8 @@ We a program for investors to achieve the following:
 We believe that RB Avioncis can be more than a standalone community product, it can become a group of skilled professional people that are involved into **builinding avionics** a concept similar on who if skilled on frame building. here is the [Discord Channel](https://discord.gg/G4u6kjmrUG)
 
 ## Demo
-https://youtu.be/_UpJ-1j9T4o
+1. https://youtu.be/UYfrsjpX7aM
+2. https://youtu.be/_UpJ-1j9T4o
 ### Picture
 ![RB-02-SixPack-1 1 20](https://github.com/user-attachments/assets/f2ef50e2-1b7a-4363-81a0-18ce3ea45fdd)
 
