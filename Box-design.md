@@ -109,3 +109,9 @@ You can search for community design directly online in [ThingVerse](https://www.
 ### Files Download alternative 2
 ![RB-02-Case3-Malphodo](https://github.com/user-attachments/assets/7a84a0e9-b59a-4338-ae99-c1f6ee5269ea)
 * https://www.thingiverse.com/thing:7127640
+
+
+
+## Parrot external
+![Parrot - RB-02](https://github.com/user-attachments/assets/17daa8ef-6543-47bd-88fb-cfccfbe32436)
+* https://www.thingiverse.com/thing:7208654
