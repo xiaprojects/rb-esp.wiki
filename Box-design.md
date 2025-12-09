@@ -90,6 +90,9 @@ You can search for community design directly online in [ThingVerse](https://www.
 * https://www.thingiverse.com/thing:7087868
 
 
+## 2.1" Touch Compact edition:
+### Files Download
+* https://www.thingiverse.com/thing:7228713
 
 ## 2.1" Touch FRONT Installation
 * Device is mounted from the FRONT, not BEHIND
